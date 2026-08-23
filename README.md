@@ -28,7 +28,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-products)
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
 
@@ -40,105 +40,25 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Alt Legal](https://www.altlegal.com/)**  
-
-  Modern cloud trademark and patent docketing platform focused on automated deadline management, filings, and portfolio tracking for IP professionals.
-
-
-
-- **[Clarivate IP Manager / TIPMS](https://clarivate.com/)**  
-
-  Enterprise intellectual property management system covering trademarks, patents, and related rights with global data, workflows, and analytics.
-
-
-
-- **[Questel](https://www.questel.com/)**  
-
-  Comprehensive IP platform offering trademark and patent management, search, and portfolio tools for corporations and law firms.
-
-
-
-- **[TM Cloud](https://www.tmcloud.com/)**  
-
-  Cloud-based trademark management software for docketing, portfolio administration, and collaboration.
-
-
-
-- **[WebTMS](https://www.webtms.com/)**  
-
-  Web-based trademark management system supporting portfolio tracking and related IP workflows.
-
-
-
-- **[IPfolio](https://www.ipfolio.com/)**  
-
-  Corporate IP portfolio management platform (often paired with Clarivate data) for centralized trademark and patent oversight.
-
-
-
-- **[FoundationIP](https://www.foundationip.com/)**  
-
-  Cloud docketing and prosecution management system widely used by law firms for trademarks and patents across many jurisdictions.
-
-
-
-- **[Pattsy Wave](https://www.pattsy.com/)**  
-
-  IP management and docketing software for trademarks, patents, and related matter tracking.
-
-
-
-- **[Inteum](https://www.inteum.com/)**  
-
-  Intellectual property management solutions covering portfolio administration and technology transfer workflows.
-
-
-
-- **[MaxVal](https://www.maxval.com/)**  
-
-  IP management and services platform supporting trademark and patent processes.
-
-
-
-- **[Clarivate TM go365 / TrademarkNow](https://clarivate.com/)**  
-
-  AI-assisted trademark clearance, watching, and brand-protection tools within the Clarivate ecosystem.
-
-
-
-- **[Corsearch TrademarkNow](https://corsearch.com/)**  
-
-  Trademark search, clearance, watching, and brand-protection platform focused on risk reduction and enforcement.
-
-
-
-- **[Questel Markify](https://www.questel.com/)**  
-
-  Trademark search and monitoring capabilities within the Questel suite.
-
-
-
-- **[Dennemeyer DIAMS](https://www.dennemeyer.com/)**  
-
-  Enterprise IP management system (DIAMS iQ) for global portfolio administration, renewals, and workflows.
-
-
-
-- **[Anaqua](https://www.anaqua.com/)**  
-
-  Leading enterprise IP management platform for trademarks, patents, docketing, reporting, and enforcement at scale.
-
-
-
-- **[Patricia IP Management](https://www.patricia.com/)**  
-
-  Intellectual property management software supporting portfolio and matter workflows.
-
-
-
-- **[AppColl](https://www.appcoll.com/)**  
-
-  Flexible docketing and matter-management platform popular with law firms and corporate IP teams (includes free tiers for some use cases).
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Alt Legal](https://www.altlegal.com/)** | Modern cloud trademark and patent docketing platform focused on automated deadline management, filings, and portfolio tracking. | Starts at **$60/month** (up to 50 matters; scales to $100/mo for 100 matters, $195/mo for 200 matters) | **14-day free trial** with full access to automated docketing features (no credit card required; includes free data migration) |
+| **[AppColl](https://www.appcoll.com/)** | Flexible docketing and matter-management platform popular with law firms and corporate IP teams (AppColl PM Pro & PM Plus). | Starts at **$100/user/month** (PM Pro) / **$130/user/month** (PM Plus) | **30-day free trial** (unrestricted features, no credit card required); **Free forever** client portal (*AppColl Tandem*) for client matter access |
+| **[WebTMS](https://www.webtms.com/)** | Comprehensive web-based trademark management system supporting portfolio tracking, renewal management, and dispute docketing. | Starts at **£167/month** (~$215/month, entry subscription based on matter count and user seats) | **14-day free trial** available upon request (access to core trademark docketing sandbox and sample dataset) |
+| **[TM Cloud](https://www.tmcloud.com/)** | Cloud-based trademark management software for docketing, portfolio administration, and automated USPTO/WIPO synchronization. | Starts at **$60/month** (entry tier up to 50 matters; $100/mo for 100 matters; now part of Alt Legal) | **14-day free trial** / interactive test sandbox upon request (sample portfolio data import included) |
+| **[MaxVal (Symphony)](https://www.maxval.com/)** | Salesforce-native IP management platform supporting end-to-end trademark lifecycle, clearance, prosecution, and docketing. | Starts at **$199/month** (Small Enterprise tier) or **$10,000/year** (base Salesforce AppExchange deployment) | **30-day free trial / proof-of-concept sandbox** available upon request (limited user seats and test portfolio records) |
+| **[Questel Markify](https://www.questel.com/)** | AI-driven trademark search, screening, and automated watch/monitoring service across global trademark registers. | Starts at **$39/year** per database (Watch service) / **$129 per comprehensive report** (Search) | **7-day free trial** for online screening tools and search platform (limited search queries upon request) |
+| **[Clarivate TM go365](https://clarivate.com/)** | Self-service trademark clearance, image matching, and screening solution powered by Clarivate's global IP registry data. | Starts at **~$618 per search** (single country comprehensive word/logo search) or annual search bundles from **~$1,200/year** | No free-forever plan; **Single-use trial clearance search & interactive guided demo** available upon request |
+| **[Corsearch TrademarkNow](https://corsearch.com/)** | AI-native trademark search, clearance, watching, and brand-protection platform (NameCheck, NameWatch, Portfolio 360). | Starts at **~$99/month** (basic screening tier) / annual plans from **~$5,000/year** based on search volume | **7-day free trial / guided evaluation access** with test clearance queries provided upon request |
+| **[Patricia IP Management (by Patrix)](https://www.patricia.com/)** | Robust all-in-one IP management system for law firms and corporations, available self-hosted or via Patricia Anywhere SaaS. | Starts at **~$50/user/month** (SaaS subscription) / license packages from **~$6,000/year** plus implementation | No free-forever plan; **30-day guided evaluation / demo environment** available upon request with sample workflows |
+| **[Inteum](https://www.inteum.com/)** | Intellectual property management and technology transfer platform for managing patents, trademarks, licenses, and agreements. | Starts at **~$5,000/year** (base institutional/corporate tier based on user seats and portfolio records) | No free-forever plan; **Interactive live sandbox demo & 14-day evaluation environment** upon consultation |
+| **[Questel (Orbit Asset / Equinox)](https://www.questel.com/)** | Enterprise IP management and docketing suite covering trademarks, designs, and patents with automated registry updates. | Starts at **~$10,000/year** (base modular subscription for Equinox / Orbit Asset) | **14-day free trial** for Orbit search & analytics module; guided trial environment for Equinox upon request |
+| **[FoundationIP](https://www.foundationip.com/)** | Cloud-based docketing and prosecution management system for law firms and corporations within the Clarivate suite. | Starts at **~$30,000/year** (enterprise-level annual subscription based on jurisdiction volume and user seats) | No free-forever plan; **Guided proof-of-concept demonstration & test data sandbox** provided during onboarding evaluation |
+| **[Clarivate IP Manager / TIPMS](https://clarivate.com/)** | Enterprise intellectual property management system covering global trademark portfolios, rules engines, and analytics. | Starts at **~$30,000/year** (Cloud Edition base enterprise tier with multi-jurisdiction rules) | No free-forever plan; **Interactive live demo and tailored sandbox walkthrough** available upon sales consultation |
+| **[IPfolio](https://www.ipfolio.com/)** | Corporate IP portfolio management platform built on Salesforce, unifying trademark tracking, spend management, and workflows. | Starts at **~$20,000/year** (enterprise corporate subscription based on portfolio size and active users) | No free-forever plan; **Live customized demo & staging environment trial** available upon request |
+| **[Pattsy Wave](https://www.pattsy.com/)** | Automated IP docketing and portfolio management software designed for trademark and patent prosecution teams (by Anaqua). | Starts at **~$6,000/year** (~$500/month base docketing package depending on matter count) | No free-forever plan; **Personalized live demonstration and sample workflow test session** upon consultation |
+| **[Dennemeyer DIAMS](https://www.dennemeyer.com/)** | Global enterprise IP management software (DIAMS iQ / Infinity) for trademark lifecycle tracking, renewals, and legal docketing. | Starts at **~$15,000/year** (enterprise deployment tier based on portfolio volume and user licenses) | No free-forever plan; **Interactive proof-of-concept demo & custom trial workspace** available on request |
+| **[Anaqua](https://www.anaqua.com/)** | Leading enterprise IP management platform (AQX) for global trademarks, patents, docketing, reporting, and brand enforcement. | Starts at **~$25,000/year** (enterprise tier based on asset count and modular capabilities) | No free-forever tier for AQX core; **Free trial available for AcclaimIP tool** & free demo portal access on Foreign Filing engine |
 
 
 
